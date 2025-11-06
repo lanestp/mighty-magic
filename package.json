@@ -1,0 +1,17 @@
+{
+  "name": "mighty-magic",
+  "version": "0.1.0",
+  "description": "A Might and Magic VII inspired first-person RPG with procedural generation",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

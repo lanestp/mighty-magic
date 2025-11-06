@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mighty Magic</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+        }
+        #game-canvas {
+            display: block;
+            width: 100vw;
+            height: 100vh;
+        }
+        #ui-overlay {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+            pointer-events: none;
+            font-size: 14px;
+        }
+        #ui-overlay .info {
+            background: rgba(0,0,0,0.5);
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div id="ui-overlay">
+        <div class="info">
+            <div>Mighty Magic - First Person View</div>
+            <div id="position">Position: (0, 0)</div>
+            <div id="seed">Seed: 12345</div>
+        </div>
+        <div class="info">
+            <div>Controls:</div>
+            <div>Arrow Keys / WASD - Move</div>
+            <div>Q/E - Turn Left/Right</div>
+            <div>Space - Wait Turn</div>
+        </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
